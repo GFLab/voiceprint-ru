@@ -1,55 +1,50 @@
-# Как выложить репозиторий в организацию Glabs
+# Публикация модели GFLab VoicePrint RU
 
-Пока репозиторий живёт локально в `D:\DSH\glabs-ecapa-ru`. Когда модель будет обучена
-и появятся веса, публикуем так.
+Локальная папка: `D:\DSH\gflab-voiceprint-ru`. Сайт: **gflab.pro**. Аккаунт: **GFLab**.
 
-## 1. Создать организацию
+## 1. Организация и репозиторий
 
-1. GitHub → **Settings → Organizations → New organization** → бесплатный план.
-2. Ник: `glabs` (или `glabs-soft`, если занято).
-3. Аватар, описание, сайт.
-4. Репозиторий визитки: `glabs/.github`, файл `profile/README.md`.
+1. GitHub → аккаунт/организация **GFLab** (уже зарегистрирован).
+2. **New repository** → имя `voiceprint-ru` → Public.
+3. Описание: «Russian speaker embedding model (ECAPA-TDNN, ONNX). Trained on Common Voice 17.0 (ru, CC0). MIT License.»
+4. Сайт репозитория: `https://gflab.pro`.
 
-## 2. Создать репозиторий
-
-1. В организации: **New repository** → имя `ecapa-ru` → Public.
-2. Не добавлять README/LICENSE (они уже есть локально).
-
-## 3. Запушить локальную папку
+## 2. Запушить локальную папку
 
 ```powershell
-cd D:\DSH\glabs-ecapa-ru
-git init
-git add .
-git commit -m "Карточка модели, лицензия и атрибуция"
+cd D:\DSH\gflab-voiceprint-ru
+git remote add origin https://github.com/GFLab/voiceprint-ru.git
 git branch -M main
-git remote add origin https://github.com/glabs/ecapa-ru.git
 git push -u origin main
 ```
 
-## 4. Добавить веса
+Репозиторий уже инициализирован, коммиты есть.
 
-Веса весят 9–25 МБ — обычный git подойдёт, но лучше **GitHub Releases**:
+## 3. Добавить веса
 
-1. Откройте **Releases → Draft a new release**, тег `v1.0.0`.
-2. Приложите `model.onnx`, `model.onnx.json`, `LICENSE`, `NOTICE.md`.
-3. Опишите метрики (силуэт, сравнение с TitaNet).
-4. В README добавьте ссылку на релиз.
+Модель 30 МБ — кладём в **GitHub Releases**, не в git:
 
-Git LFS не нужен при таком размере, но если появятся чекпойнты — включите.
+1. **Releases → Draft a new release**, тег `v1.0.0`.
+2. Приложить `ecapa_cv.onnx` (переименовать в `voiceprint-ru-v1.0.0.onnx`), `LICENSE`, `NOTICE.md`.
+3. В описании: EER 5,43 % (чистые) и 10,12 % («диктофон»), сравнение с TitaNet.
+4. Ссылку на релиз добавить в README.
 
-## 5. Финальная проверка
+## 4. Проверка перед публикацией
 
-- [ ] в README указаны метрики и ограничения;
+- [ ] в README метрики и ограничения;
 - [ ] `LICENSE` (MIT) в корне;
-- [ ] `NOTICE.md` с атрибуцией Golos и SberDevices;
-- [ ] в описании репозитория: «Trained on Common Voice 17.0 (ru, CC0), MIT License»;
+- [ ] `NOTICE.md` с атрибуцией Common Voice;
+- [ ] в описании репозитория строка про CC0 и MIT;
 - [ ] релиз с весами и ссылкой из README;
-- [ ] в плагине рядом с моделью лежат те же LICENSE и NOTICE.
+- [ ] домен `gflab.pro` указан в профиле.
 
-## 6. Платный плагин
+## 5. Плагин
 
-Код плагина остаётся в приватном репозитории организации. В плагин кладём
-`model.onnx`, `LICENSE-GOLOS.txt`, `NOTICE.md`, а в окне «О плагине» — строку
-атрибуции со ссылкой на публичный репозиторий. Этого достаточно: получатель весов
-автоматически получает предложение лицензии от Сбера (раздел 2(a)(5)).
+В плагине модель лежит как `models/diarization/ecapa_ru.onnx` (имя файла техническое,
+его читает `asr_service.py`). Рядом положить `LICENSE` и `NOTICE.md` из этого
+репозитория — этого достаточно, CC0 не требует ничего сверх.
+
+## 6. Что переименовать в будущем
+
+- файл модели в плагине — по желанию, вместе с правкой `ecapa_model` в `asr_service.py`;
+- папку `talker-embedding` (код обучения) — не обязательно, это внутренний репозиторий.

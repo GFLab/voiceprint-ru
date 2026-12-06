@@ -1,4 +1,4 @@
-# TalkerBox ECAPA-RU — русский отпечаток голоса
+# GFLab VoicePrint RU — русский отпечаток голоса
 
 Открытая модель для определения «кто говорил» (speaker embedding) на русской речи.
 Маленький ONNX-файл, работает на CPU, без облака и без PyTorch в рантайме.
@@ -39,7 +39,7 @@ EER (равная ошибка верификации) на 37 спикерах,
 | Модель | Чистые записи | «Диктофон» |
 |---|---|---|
 | TitaNet small (NeMo) | 13,61 % | 20,65 % |
-| **TalkerBox ECAPA-RU** | **5,43 %** | **10,12 %** |
+| **GFLab VoicePrint RU** | **5,43 %** | **10,12 %** |
 
 На реальной 30-минутной записи суда при 14 спикерах силуэт кластеров **0,426** против
 0,428 у TitaNet — паритет при равном числе спикеров.
@@ -51,7 +51,7 @@ EER (равная ошибка верификации) на 37 спикерах,
 - 25 эпох на Tesla A10, ~20 минут;
 - аугментация: имитация помещения, диктофона, шума (50 % сегментов).
 
-Код обучения и воспроизведения: `talker-embedding` (закрытый репозиторий Glabs).
+Код обучения и воспроизведения: `talker-embedding` (закрытый репозиторий GFLab).
 
 ## Лицензия и атрибуция
 
@@ -69,10 +69,10 @@ EER (равная ошибка верификации) на 37 спикерах,
 ## Цитирование
 
 ```
-@misc{talkerbox_ecapa_ru,
-  title  = {TalkerBox ECAPA-RU: Russian speaker embedding model},
-  author = {Glabs},
-  note   = {Trained on Common Voice 17.0 (ru, CC0)},
+@misc{gflab_voiceprint_ru,
+  title  = {GFLab VoicePrint RU: Russian speaker embedding model},
+  author = {GFLab},
+  note   = {Trained on Common Voice 17.0 (ru, CC0), gflab.pro},
   year   = {2026}
 }
 ```
