@@ -32,7 +32,7 @@ git push -u origin main
 Веса весят 9–25 МБ — обычный git подойдёт, но лучше **GitHub Releases**:
 
 1. Откройте **Releases → Draft a new release**, тег `v1.0.0`.
-2. Приложите `model.onnx`, `model.onnx.json`, `LICENSE-GOLOS.txt`.
+2. Приложите `model.onnx`, `model.onnx.json`, `LICENSE`, `NOTICE.md`.
 3. Опишите метрики (силуэт, сравнение с TitaNet).
 4. В README добавьте ссылку на релиз.
 
@@ -41,9 +41,9 @@ Git LFS не нужен при таком размере, но если появ
 ## 5. Финальная проверка
 
 - [ ] в README указаны метрики и ограничения;
-- [ ] `LICENSE-GOLOS.txt` в корне, полный текст;
+- [ ] `LICENSE` (MIT) в корне;
 - [ ] `NOTICE.md` с атрибуцией Golos и SberDevices;
-- [ ] в описании репозитория: «Trained on Golos (SberDevices), Sber Public License»;
+- [ ] в описании репозитория: «Trained on Common Voice 17.0 (ru, CC0), MIT License»;
 - [ ] релиз с весами и ссылкой из README;
 - [ ] в плагине рядом с моделью лежат те же LICENSE и NOTICE.
 
