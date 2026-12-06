@@ -3,6 +3,15 @@
 Открытая модель для определения «кто говорил» (speaker embedding) на русской речи.
 Маленький ONNX-файл, работает на CPU, без облака и без PyTorch в рантайме.
 
+## Скачать
+
+Веса: [release v1.0.0](https://github.com/GFLab/voiceprint-ru/releases/latest)
+(файл oiceprint-ru-v1.0.0.onnx, 30 МБ).
+
+`
+curl -L -o voiceprint-ru.onnx https://github.com/GFLab/voiceprint-ru/releases/latest/download/voiceprint-ru-v1.0.0.onnx
+`
+
 ## Статус
 
 Модель обучена и проверена. Веса будут выложены в релизе.
