@@ -64,8 +64,24 @@ EER (равная ошибка верификации) на 37 спикерах,
 
 ## Лицензия и атрибуция
 
-- веса: **MIT**, см. [LICENSE](LICENSE);
-- данные: Common Voice CC0, подробности в [NOTICE.md](NOTICE.md).
+- веса, документация и сопровождающие файлы: **CC BY 4.0** (с 27.12.2026), см. [LICENSE](LICENSE);
+- обязательная атрибуция: [ATTRIBUTION.md](ATTRIBUTION.md);
+- данные: Common Voice 17.0 (CC0), подробности в [NOTICE.md](NOTICE.md);
+- ранее выпущенный тег `v1.0.0` остаётся под MIT: https://github.com/GFLab/voiceprint-ru/blob/v1.0.0/LICENSE
+
+### Обязательная атрибуция в программе
+
+Если модель или её производная используется в программе, приложении или сервисе,
+в **публичном описании программы** (README, страница магазина, сайт) и в разделе
+«О программе» / «Благодарности», если он есть, должна быть явно указана строка:
+
+> Отпечатки голоса: GFLab VoicePrint RU (GFLab) — https://gflab.pro
+
+Допускается английский вариант:
+
+> Voice fingerprinting: GFLab VoicePrint RU (GFLab) — https://gflab.pro
+
+Требование и примеры — в [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Ограничения
 
