@@ -24,8 +24,8 @@ git push -u origin main
 
 Модель 30 МБ — кладём в **GitHub Releases**, не в git:
 
-1. **Releases → Draft a new release**, тег `v1.0.0`.
-2. Приложить `ecapa_cv.onnx` (переименовать в `voiceprint-ru-v1.0.0.onnx`), `LICENSE`, `NOTICE.md`.
+1. **Releases → Draft a new release**, тег `v1.1.0` (уже выпущен с CC BY 4.0).
+2. Приложить `ecapa_cv.onnx` (переименовать в `voiceprint-ru-v1.1.0.onnx`), `LICENSE`, `ATTRIBUTION.md`, `NOTICE.md`.
 3. В описании: EER 5,43 % (чистые) и 10,12 % («диктофон»), сравнение с TitaNet.
 4. Ссылку на релиз добавить в README.
 
@@ -41,9 +41,9 @@ git push -u origin main
 ## Лицензирование новых релизов
 
 - `v1.0.0` уже выпущен под MIT и остаётся под MIT — отозвать его нельзя.
-- Для весов под CC BY 4.0 нужен новый тег и новый релиз (например, `v1.1.0`):
-  в нём должны лежать `LICENSE` (CC BY 4.0), `ATTRIBUTION.md`, `NOTICE.md`
-  и веса; в описании релиза нужно указать обязательную атрибуцию GFLab.
+- `v1.1.0` от 27.12.2026 содержит те же веса под CC BY 4.0:
+  `LICENSE`, `ATTRIBUTION.md`, `NOTICE.md` и `voiceprint-ru-v1.1.0.onnx`.
+- Для будущих релизов сохранять эту лицензию и обязательную атрибуцию GFLab.
 
 ## 5. Плагин
 

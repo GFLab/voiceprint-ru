@@ -5,16 +5,16 @@
 
 ## Скачать
 
-Веса: [release v1.0.0](https://github.com/GFLab/voiceprint-ru/releases/latest)
-(файл oiceprint-ru-v1.0.0.onnx, 30 МБ).
+Веса: [release v1.1.0](https://github.com/GFLab/voiceprint-ru/releases/latest)
+(файл `voiceprint-ru-v1.1.0.onnx`, 30 МБ; веса те же, что в v1.0.0).
 
 `
-curl -L -o voiceprint-ru.onnx https://github.com/GFLab/voiceprint-ru/releases/latest/download/voiceprint-ru-v1.0.0.onnx
+curl -L -o voiceprint-ru.onnx https://github.com/GFLab/voiceprint-ru/releases/latest/download/voiceprint-ru-v1.1.0.onnx
 `
 
 ## Статус
 
-Модель обучена и проверена. Веса будут выложены в релизе.
+Модель обучена и проверена. Веса выложены в релизе v1.1.0.
 
 ## Что это
 
